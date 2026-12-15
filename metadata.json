@@ -1,0 +1,8 @@
+{
+  "name": "Remix v3 Cognitive Twin",
+  "description": "A comprehensive digital brain model platform analyzing cognitive patterns through 18 interactive tests, real-time behavioral tracking, resilience analysis, and AI-driven growth optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
